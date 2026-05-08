@@ -1,0 +1,35 @@
+<template>
+  <lightning-card title="Account Health" icon-name="standard:account">
+    <div class="slds-p-horizontal_medium slds-p-bottom_medium">
+      <template lwc:if={loading}>
+        <div class="slds-align_absolute-center slds-p-vertical_medium">
+          <lightning-spinner
+            alternative-text="Loading Health Score"
+            size="small"
+          ></lightning-spinner>
+        </div>
+      </template>
+      <template lwc:elseif={hasError}>
+        <div
+          class="slds-text-color_error slds-text-align_center slds-p-vertical_medium"
+        >
+          {errorMessage}
+        </div>
+      </template>
+      <template lwc:else>
+        <div
+          class="slds-grid slds-grid_vertical-align-center slds-gutters_small"
+        >
+          <template lwc:if={hasScore}>
+            <div class="slds-col">
+              <div class="score-value">{score}</div>
+            </div>
+          </template>
+          <div class="slds-col">
+            <span class={badgeClass}>{tierLabel}</span>
+          </div>
+        </div>
+      </template>
+    </div>
+  </lightning-card>
+</template>

@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\palil\\\\OneDrive\\\\Desktop\\\\backup\\\\ClaudeDemo\" -Recurse -Directory)",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\palil\\\\OneDrive\\\\Desktop\\\\backup\\\\ClaudeDemo\\\\force-app\\\\main\\\\default\\\\lwc\" -Directory)",
+      "Bash(Select-Object -ExpandProperty Name)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\palil\\\\OneDrive\\\\Desktop\\\\backup\\\\ClaudeDemo\\\\force-app\\\\main\\\\default\\\\lwc\" -Directory | ForEach-Object { $_.Name })",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\palil\\\\OneDrive\\\\Desktop\\\\backup\\\\ClaudeDemo\" -Recurse -Directory | Where-Object { $_.Name -eq \"lwc\" } | Select-Object -ExpandProperty FullName)",
+      "PowerShell([System.IO.Directory]::GetDirectories\\(\"C:\\\\Users\\\\palil\\\\OneDrive\\\\Desktop\\\\backup\\\\ClaudeDemo\\\\force-app\\\\main\\\\default\\\\lwc\"\\))",
+      "Bash(npx prettier *)",
+      "Bash(npm run *)",
+      "Bash(where sf *)",
+      "Bash(sf org *)",
+      "Bash(sf project *)",
+      "Bash(sf apex *)"
+    ]
+  }
+}

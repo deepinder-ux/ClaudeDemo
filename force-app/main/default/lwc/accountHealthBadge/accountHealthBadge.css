@@ -1,0 +1,25 @@
+.score-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.tier-green {
+  background-color: #2e844a;
+  color: #fff;
+}
+
+.tier-yellow {
+  background-color: #fe9339;
+  color: #fff;
+}
+
+.tier-red {
+  background-color: #ba0517;
+  color: #fff;
+}
+
+.tier-none {
+  background-color: #b0adab;
+  color: #fff;
+}

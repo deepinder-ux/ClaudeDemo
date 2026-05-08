@@ -1,0 +1,21 @@
+<template>
+  <lightning-card title="Lead Score" icon-name="standard:lead_score">
+    <div class="slds-p-horizontal_medium slds-p-bottom_medium">
+      <template lwc:if={hasScore}>
+        <div
+          class="slds-grid slds-grid_vertical-align-center slds-gutters_small"
+        >
+          <div class="slds-col">
+            <div class="score-value">{score}</div>
+          </div>
+          <div class="slds-col">
+            <span class={badgeClass}>{tierLabel}</span>
+          </div>
+        </div>
+      </template>
+      <template lwc:else>
+        <p class="slds-text-color_weak">No score available.</p>
+      </template>
+    </div>
+  </lightning-card>
+</template>
