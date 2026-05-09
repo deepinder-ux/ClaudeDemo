@@ -14,7 +14,7 @@ Used by 500+ users globally. Mission-critical.
 - SFDX project structure
 
 ## Org Aliases
-- DevOrg: development sandbox (default for Claude)
+- ClaudeDemo: development sandbox (default for Claude)
 - UAT: user acceptance testing
 - Production: production org (READ ONLY for Claude)
 
@@ -79,10 +79,10 @@ Used by 500+ users globally. Mission-critical.
 ## Deployment Process
 
 ### Standard Deploy Command:
-sf project deploy start --source-dir force-app --target-org DevOrg
+sf project deploy start --source-dir force-app --target-org ClaudeDemo
 
 ### Run Tests:
-sf apex run test --code-coverage --result-format human --target-org DevOrg
+sf apex run test --code-coverage --result-format human --target-org ClaudeDemo
 
 ### Coverage Requirements:
 - Minimum: 75% (Salesforce requirement)
@@ -107,7 +107,7 @@ sf apex run test --code-coverage --result-format human --target-org DevOrg
 - Bypass FLS/CRUD checks
 
 ### ALWAYS:
-- Test in DevOrg first
+- Test in ClaudeDemo first
 - Run tests after every deployment
 - Use Named Credentials for callouts
 - Add System.runAs() for permission tests

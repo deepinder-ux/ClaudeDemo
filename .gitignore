@@ -46,3 +46,35 @@ $RECYCLE.BIN/
 **/__pycache__/
 **/.venv/
 **/venv/
+
+# Add these patterns to .gitignore:
+
+# Claude Code session data
+.claude/sessions/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Salesforce sensitive
+**/auth/
+.sfdx/
+.sf/
+
+# API keys and certs
+*.key
+*.pem
+*.p12
+secrets.json
+config/credentials.json
+
+# Personal CLAUDE.md (if you want)
+.claude/CLAUDE.local.md
+
+# IDE
+.vscode/settings.json
+
+# OS
+.DS_Store
+Thumbs.db
